@@ -1,0 +1,7 @@
+.selected{
+    color: #e05555;
+    font-weight: bold;
+}
+.notselected{
+    color: #aaa;
+}
